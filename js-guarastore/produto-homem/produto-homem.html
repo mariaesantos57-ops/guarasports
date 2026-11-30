@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Camiseta Dry Fit | Guará</title>
+
+    <link rel="stylesheet" href="produto-homem.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+        <a href="../home-page/home-page.html" class="logo">
+            guará<span>.</span>
+        </a>
+
+        <a href="../masculino/masculino.html" class="voltar">
+            <i class="fa-solid fa-arrow-left"></i>
+            Voltar para masculino
+        </a>
+
+        <a href="../carrinho/carrinho.html" class="icone-carrinho">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="contador-carrinho">0</span>
+        </a>
+
+    </header>
+
+    <!-- CONTEÚDO DO PRODUTO -->
+    <main class="pagina-produto">
+
+        <!-- CAMINHO DE NAVEGAÇÃO -->
+        <div class="breadcrumb">
+            <a href="../home-page/home-page.html">Início</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <a href="../masculino/masculino.html">Masculino</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <strong>Camiseta Dry Fit</strong>
+        </div>
+
+        <!-- DETALHES DO PRODUTO -->
+        <section class="produto-container">
+
+            <!-- IMAGEM -->
+            <div class="produto-imagem">
+
+                <span class="etiqueta">DESTAQUE</span>
+
+                <img
+                    src="../imagens-2/MASCULINO.jpg"
+                    alt="Camiseta Dry Fit Guará"
+                >
+
+            </div>
+
+            <!-- INFORMAÇÕES -->
+            <div class="produto-informacoes">
+
+                <span class="categoria">MASCULINO / CAMISETAS</span>
+
+                <h1>Camiseta Dry Fit</h1>
+
+                <div class="avaliacao">
+                    <span>★★★★★</span>
+                    <small>Produto em destaque</small>
+                </div>
+
+                <div class="preco">
+                    <strong>R$ 119,90</strong>
+                    <span>ou em até 3x de R$ 39,97</span>
+                </div>
+
+                <div class="linha"></div>
+
+                <h3>Descrição</h3>
+
+                <p class="descricao">
+                    Desenvolvida para acompanhar seu ritmo, a Camiseta
+                    Dry Fit Guará combina conforto, leveza e funcionalidade.
+                    Ideal para atividades físicas e para o dia a dia.
+                </p>
+
+                <div class="linha"></div>
+
+                <!-- TAMANHOS -->
+                <div class="selecao-tamanho">
+
+                    <div class="titulo-opcao">
+                        <h3>Selecione o tamanho</h3>
+                        <span id="tamanho-escolhido">Nenhum selecionado</span>
+                    </div>
+
+                    <div class="tamanhos">
+                        <button type="button" class="tamanho" data-tamanho="P">P</button>
+                        <button type="button" class="tamanho" data-tamanho="M">M</button>
+                        <button type="button" class="tamanho" data-tamanho="G">G</button>
+                        <button type="button" class="tamanho" data-tamanho="GG">GG</button>
+                    </div>
+
+                </div>
+
+                <!-- QUANTIDADE -->
+                <div class="quantidade-container">
+
+                    <h3>Quantidade</h3>
+
+                    <div class="quantidade-controle">
+
+                        <button type="button" id="diminuir">−</button>
+
+                        <span id="quantidade">1</span>
+
+                        <button type="button" id="aumentar">+</button>
+
+                    </div>
+
+                </div>
+
+                <!-- BOTÕES DE COMPRA -->
+                <div class="botoes-compra">
+
+                    <button type="button" id="comprar-agora" class="botao-comprar">
+                        COMPRAR AGORA
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <button type="button" id="adicionar-carrinho" class="botao-carrinho">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        ADICIONAR AO CARRINHO
+                    </button>
+
+                </div>
+
+                <!-- INFORMAÇÕES ADICIONAIS -->
+                <div class="informacoes-adicionais">
+
+                    <div>
+                        <i class="fa-solid fa-truck-fast"></i>
+                        <span>Entrega para todo o Brasil</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>Compra segura</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-rotate-left"></i>
+                        <span>Consulte nossa política de trocas</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <p>© 2026 Guará. Todos os direitos reservados.</p>
+        <span>Vista sua melhor versão.</span>
+    </footer>
+
+    <script src="produto-homem.js"></script>
+
+</body>
+</html>

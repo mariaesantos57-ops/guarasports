@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rastrear pedido | Guará</title>
+
+    <link rel="stylesheet" href="rastreamento.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <a href="../index.html" class="logo">
+            guará<span>.</span>
+        </a>
+
+        <nav>
+            <a href="../home-page/home-page.html">Início</a>
+            <a href="../masculino/masculino.html">Masculino</a>
+            <a href="../feminino/feminino.html">Feminino</a>
+        </nav>
+
+        <a href="../carrinho/carrinho.html" class="icone-carrinho">
+            <i class="fa-solid fa-bag-shopping"></i>
+        </a>
+    </header>
+
+    <main class="container">
+
+        <section class="titulo-pagina">
+            <span class="subtitulo">ACOMPANHE SUA COMPRA</span>
+            <h1>Rastreie seu pedido<span>.</span></h1>
+            <p>Veja em qual etapa está a entrega da sua compra.</p>
+        </section>
+
+        <section class="busca-container">
+            <label for="codigoPedido">Código do pedido</label>
+
+            <div class="campo-busca">
+                <i class="fa-solid fa-box"></i>
+                <input
+                    type="text"
+                    id="codigoPedido"
+                    placeholder="Ex: GUA123456"
+                    maxlength="12"
+                >
+                <button id="botaoRastrear" type="button">
+                    Rastrear pedido
+                </button>
+            </div>
+
+            <p class="ajuda">
+                <i class="fa-solid fa-circle-info"></i>
+                Digite o código recebido após a confirmação da compra.
+            </p>
+        </section>
+
+        <section class="resultado" id="resultado">
+
+            <div class="pedido-topo">
+                <div>
+                    <span class="etiqueta">PEDIDO</span>
+                    <h2 id="numeroPedido">GUA123456</h2>
+                </div>
+
+                <span class="status-geral" id="statusGeral">
+                    Em trânsito
+                </span>
+            </div>
+
+            <div class="produto">
+                <div class="produto-imagem">
+                    <i class="fa-solid fa-shirt"></i>
+                </div>
+
+                <div class="produto-info">
+                    <h3 id="nomeProduto">Camiseta Dry Fit</h3>
+                    <p>Pedido confirmado • 1 unidade</p>
+                    <strong id="valorProduto">R$ 119,90</strong>
+                </div>
+            </div>
+
+            <div class="entrega-info">
+                <div>
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <div>
+                        <span>PREVISÃO DE ENTREGA</span>
+                        <strong id="previsaoEntrega">05 de dezembro de 2026</strong>
+                    </div>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <span>DESTINO</span>
+                        <strong>Endereço cadastrado</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="linha-divisoria"></div>
+
+            <h3 class="titulo-andamento">Acompanhe a entrega</h3>
+            <p class="descricao-andamento">
+                Confira as atualizações do seu pedido.
+            </p>
+
+            <div class="timeline" id="timeline">
+
+                <div class="etapa concluida">
+                    <div class="marcador">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <div class="etapa-texto">
+                        <h4>Pedido confirmado</h4>
+                        <p>Seu pedido foi recebido pela Guará.</p>
+                        <span>30/11/2026 • 09:30</span>
+                    </div>
+                </div>
+
+                <div class="etapa concluida">
+                    <div class="marcador">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <div class="etapa-texto">
+                        <h4>Pedido em preparação</h4>
+                        <p>Estamos preparando seus produtos.</p>
+                        <span>30/11/2026 • 14:20</span>
+                    </div>
+                </div>
+
+                <div class="etapa atual">
+                    <div class="marcador">
+                        <i class="fa-solid fa-truck"></i>
+                    </div>
+                    <div class="etapa-texto">
+                        <h4>Pedido em trânsito</h4>
+                        <p>Sua encomenda está a caminho do destino.</p>
+                        <span>01/12/2026 • 08:15</span>
+                    </div>
+                </div>
+
+                <div class="etapa">
+                    <div class="marcador">
+                        <i class="fa-solid fa-house"></i>
+                    </div>
+                    <div class="etapa-texto">
+                        <h4>Saiu para entrega</h4>
+                        <p>O pedido está próximo de chegar até você.</p>
+                        <span>Aguardando atualização</span>
+                    </div>
+                </div>
+
+                <div class="etapa">
+                    <div class="marcador">
+                        <i class="fa-solid fa-box-open"></i>
+                    </div>
+                    <div class="etapa-texto">
+                        <h4>Pedido entregue</h4>
+                        <p>Sua compra foi entregue com sucesso!</p>
+                        <span>Aguardando atualização</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="aviso">
+                <i class="fa-solid fa-circle-info"></i>
+                <p>Este é um rastreamento demonstrativo. As informações e datas são fictícias.</p>
+            </div>
+
+        </section>
+
+        <a href="../index.html" class="voltar">
+            <i class="fa-solid fa-arrow-left"></i>
+            Voltar para a loja
+        </a>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Guará. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="rastreamento.js"></script>
+
+</body>
+</html>

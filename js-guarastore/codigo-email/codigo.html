@@ -1,0 +1,171 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verificação de código | Guará</title>
+
+    <link rel="stylesheet" href="./codigo.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+        <div class="logo">
+            <a href="../index.html">guará</a>
+        </div>
+
+        <div class="icones">
+
+            <a href="../login/login.html" title="Minha conta">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+            <a href="../rastreamento/rastreamento.html" title="Rastrear meu pedido">
+    <i class="fa-solid fa-truck-fast"></i>
+</a>
+
+            <a href="#" title="Carrinho">
+                <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENU -->
+    <nav class="menu">
+
+        <div class="menu-esquerdo">
+            <a href="#">Enviar para</a>
+            <a href="#">Todas as categorias</a>
+            <a href="#">Sobre nós</a>
+        </div>
+
+    </nav>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="codigo-container">
+
+        <section class="codigo-card">
+
+            <!-- ÍCONE -->
+            <div class="codigo-icone">
+                <i class="fa-regular fa-envelope"></i>
+            </div>
+
+
+            <!-- TÍTULO -->
+            <div class="codigo-header">
+
+                <h1>Verifique seu e-mail</h1>
+
+                <p>
+                    Enviamos um código de verificação
+                    para o seu e-mail. Digite os 5 números
+                    recebidos para continuar.
+                </p>
+
+            </div>
+
+
+            <!-- FORMULÁRIO -->
+            <form class="codigo-form" action="nova-senha.html" method="get">
+
+                <div class="campo">
+
+                    <label for="codigo">Código de verificação</label>
+
+                    <div class="input-container">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <input
+                            type="text"
+                            id="codigo"
+                            name="codigo"
+                            placeholder="Digite os 5 números"
+                            maxlength="5"
+                            minlength="5"
+                            pattern="[0-9]{5}"
+                            inputmode="numeric"
+                            autocomplete="one-time-code"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTÃO -->
+<button
+    type="button"
+    class="botao botao-verificar"
+    onclick="window.location.href='../nova-senha/nova-senha.html'"
+>
+    Verificar código
+</button>
+
+
+                <!-- REENVIAR -->
+                <p class="reenviar-texto">
+                    Não recebeu o código?
+                    <a href="redefinir-senha.html">Enviar novamente</a>
+                </p>
+
+
+                <!-- VOLTAR -->
+                <a href="redefinir-senha.html" class="botao botao-voltar">
+                    Voltar
+                </a>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="rodape-item">
+            <i class="fa-brands fa-instagram"></i>
+            <p>@guara.oficial</p>
+        </div>
+
+        <div class="rodape-item">
+            <i class="fa-solid fa-users"></i>
+            <p>+20mil clientes satisfeitos</p>
+        </div>
+
+        <div class="rodape-item">
+            <i class="fa-solid fa-leaf"></i>
+            <p>
+                moda esportiva<br>
+                com responsabilidade
+            </p>
+        </div>
+
+        <div class="rodape-logo">
+            guará
+        </div>
+
+    </footer>
+
+</body>
+</html>
+```

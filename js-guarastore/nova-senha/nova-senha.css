@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #F8F0E7;
+    color: #2D1B10;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background-color: #2D1B10;
+    padding: 22px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo a {
+    font-family: 'Manrope', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: #F36B16;
+    text-decoration: none;
+}
+
+.icones {
+    display: flex;
+    gap: 25px;
+}
+
+.icones a {
+    color: #F8F0E7;
+    font-size: 19px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.icones a:hover {
+    color: #F36B16;
+}
+
+/* MENU */
+
+.menu {
+    background-color: #F2E0CD;
+    padding: 15px 7%;
+    border-bottom: 1px solid #e5d2bd;
+}
+
+.menu-esquerdo {
+    display: flex;
+    gap: 35px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ÁREA PRINCIPAL */
+
+.senha-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.senha-card {
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 480px;
+    padding: 45px 42px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(45, 27, 16, 0.08);
+}
+
+/* CABEÇALHO DO CARD */
+
+.senha-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.icone-sucesso {
+    width: 62px;
+    height: 62px;
+    background-color: #F8F0E7;
+    color: #F36B16;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 25px;
+}
+
+.senha-header h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+
+.senha-header p {
+    color: #806f62;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* FORMULÁRIO */
+
+.senha-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.campo label {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #dfd2c6;
+    border-radius: 9px;
+    padding: 0 15px;
+    transition: 0.3s;
+}
+
+.input-container:focus-within {
+    border-color: #F36B16;
+    box-shadow: 0 0 0 3px rgba(243, 107, 22, 0.10);
+}
+
+.input-container i {
+    color: #a18b79;
+}
+
+.input-container input {
+    width: 100%;
+    padding: 15px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+}
+
+.input-container input::placeholder {
+    color: #aa9b8e;
+}
+
+/* MENSAGEM DE ERRO */
+
+#mensagem-erro {
+    color: #d9570c;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* BOTÃO */
+
+.botao-redefinir {
+    width: 100%;
+    padding: 15px;
+    background-color: #F36B16;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 9px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-redefinir:hover {
+    background-color: #d9570c;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: #2D1B10;
+    color: #F8F0E7;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 55px;
+    flex-wrap: wrap;
+}
+
+.rodape-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.rodape-item i {
+    color: #F36B16;
+    font-size: 18px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .cabecalho {
+        padding: 18px 5%;
+    }
+
+    .menu {
+        padding: 13px 5%;
+    }
+
+    .menu-esquerdo {
+        gap: 15px;
+        font-size: 11px;
+        flex-wrap: wrap;
+    }
+
+    .senha-container {
+        padding: 40px 16px;
+    }
+
+    .senha-card {
+        padding: 35px 23px;
+    }
+
+    .senha-header h1 {
+        font-size: 23px;
+    }
+
+    .rodape {
+        gap: 20px;
+        padding: 25px 15px;
+    }
+}

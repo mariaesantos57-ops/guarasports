@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nova senha | Guará</title>
+
+    <link rel="stylesheet" href="nova-senha.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div class="logo">
+            <a href="../index.html">guará</a>
+        </div>
+
+        <div class="icones">
+            <a href="../login/login.html">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+        </div>
+
+    </header>
+
+    <nav class="menu">
+        <div class="menu-esquerdo">
+            <span>Enviar para</span>
+            <span>Todas as categorias</span>
+            <span>Sobre nós</span>
+        </div>
+    </nav>
+
+    <main class="senha-container">
+
+        <section class="senha-card">
+
+            <div class="senha-header">
+
+                <div class="icone-sucesso">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+
+                <h1>Código verificado com sucesso!</h1>
+
+                <p>
+                    Agora escolha uma nova senha para sua conta
+                    e volte a aproveitar a Guará.
+                </p>
+
+            </div>
+
+            <form class="senha-form" onsubmit="redefinirSenha(event)">
+
+                <div class="campo">
+
+                    <label for="senha">Nova senha</label>
+
+                    <div class="input-container">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="senha"
+                            placeholder="Digite sua nova senha"
+                            required
+                            minlength="6"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="confirmar-senha">Repita sua senha</label>
+
+                    <div class="input-container">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="confirmar-senha"
+                            placeholder="Digite novamente sua senha"
+                            required
+                            minlength="6"
+                        >
+                    </div>
+
+                </div>
+
+                <p id="mensagem-erro"></p>
+
+                <button type="submit" class="botao-redefinir">
+                    Redefinir
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+
+        <div class="rodape-item">
+            <i class="fa-brands fa-instagram"></i>
+            <p>@guara.oficial</p>
+        </div>
+
+        <div class="rodape-item">
+            <i class="fa-regular fa-envelope"></i>
+            <p>Atendimento ao cliente</p>
+        </div>
+
+        <div class="rodape-item">
+            <i class="fa-solid fa-leaf"></i>
+            <p>Moda e sustentabilidade</p>
+        </div>
+
+    </footer>
+
+    <script>
+        function redefinirSenha(event) {
+            event.preventDefault();
+
+            const senha = document.getElementById("senha").value;
+            const confirmarSenha = document.getElementById("confirmar-senha").value;
+            const mensagem = document.getElementById("mensagem-erro");
+
+            if (senha !== confirmarSenha) {
+                mensagem.textContent = "As senhas não coincidem. Tente novamente.";
+                return;
+            }
+
+            window.location.href = "../login/login.html";
+        }
+    </script>
+
+</body>
+</html>

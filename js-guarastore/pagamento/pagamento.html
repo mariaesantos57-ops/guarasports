@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento | Guará</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="pagamento.css">
+</head>
+
+<body>
+
+<header class="cabecalho">
+    <a href="../home-page/home-page.html" class="logo">guará<span>.</span></a>
+
+    <div class="etapas">
+        <span class="concluida"><i class="fa-solid fa-check"></i> Carrinho</span>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span class="ativa">Pagamento</span>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span>Confirmação</span>
+    </div>
+</header>
+
+<main class="container">
+
+    <div class="titulo-pagina">
+        <span>QUASE LÁ!</span>
+        <h1>Finalizar pedido</h1>
+        <p>Confira seus produtos e escolha como deseja pagar.</p>
+    </div>
+
+    <div class="conteudo-pagamento">
+
+        <section class="coluna-principal">
+
+            <!-- RESUMO DOS PRODUTOS -->
+            <div class="bloco">
+                <div class="titulo-bloco">
+                    <h2><i class="fa-solid fa-bag-shopping"></i> Seus produtos</h2>
+                    <a href="../carrinho/carrinho.html">Voltar ao carrinho</a>
+                </div>
+
+                <div id="lista-produtos" class="lista-produtos">
+                    <p class="carregando">Carregando produtos...</p>
+                </div>
+            </div>
+
+            <!-- ENTREGA -->
+            <div class="bloco">
+                <div class="titulo-bloco">
+                    <h2><i class="fa-solid fa-truck-fast"></i> Entrega</h2>
+                </div>
+
+                <label for="cep">Informe seu CEP</label>
+
+                <div class="campo-cep">
+                    <input
+                        type="text"
+                        id="cep"
+                        placeholder="00000-000"
+                        maxlength="9"
+                        inputmode="numeric"
+                    >
+
+                    <button type="button" id="calcular-frete">
+                        Calcular frete
+                    </button>
+                </div>
+
+                <a class="link-cep" href="https://buscacepinter.correios.com.br/app/endereco/index.php" target="_blank">
+                    Não sei meu CEP
+                </a>
+
+                <p id="mensagem-cep" class="mensagem"></p>
+
+                <div id="endereco" class="endereco" hidden>
+                    <p><strong>Endereço encontrado:</strong></p>
+                    <p id="endereco-texto"></p>
+                </div>
+
+                <div id="opcoes-frete" class="opcoes-frete" hidden>
+                    <label class="opcao-frete">
+                        <input type="radio" name="frete" value="15.90" checked>
+                        <span>
+                            <strong>Entrega padrão</strong>
+                            <small>Prazo estimado: 5 a 10 dias úteis</small>
+                        </span>
+                        <strong>R$ 15,90</strong>
+                    </label>
+
+                    <label class="opcao-frete">
+                        <input type="radio" name="frete" value="24.90">
+                        <span>
+                            <strong>Entrega expressa</strong>
+                            <small>Prazo estimado: 2 a 5 dias úteis</small>
+                        </span>
+                        <strong>R$ 24,90</strong>
+                    </label>
+                </div>
+
+                <p class="aviso-frete">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Valores e prazos demonstrativos para o protótipo.
+                </p>
+            </div>
+
+            <!-- PAGAMENTO -->
+            <div class="bloco">
+                <div class="titulo-bloco">
+                    <h2><i class="fa-regular fa-credit-card"></i> Forma de pagamento</h2>
+                </div>
+
+                <div class="formas-pagamento">
+
+                    <label class="forma">
+                        <input type="radio" name="pagamento" value="pix" checked>
+                        <i class="fa-brands fa-pix"></i>
+                        <span>Pix</span>
+                    </label>
+
+                    <label class="forma">
+                        <input type="radio" name="pagamento" value="cartao">
+                        <i class="fa-regular fa-credit-card"></i>
+                        <span>Cartão de crédito</span>
+                    </label>
+
+                </div>
+
+                <div id="info-pix" class="info-pagamento">
+                    <i class="fa-brands fa-pix"></i>
+                    <div>
+                        <strong>Pagamento via Pix</strong>
+                        <p>Após a finalização, será exibida uma confirmação demonstrativa do pedido.</p>
+                    </div>
+                </div>
+
+                <div id="info-cartao" class="campos-cartao" hidden>
+                    <p class="aviso-teste">
+                        Demonstração visual: não informe dados reais de cartão.
+                    </p>
+
+                    <label for="nome-cartao">Nome no cartão</label>
+                    <input type="text" id="nome-cartao" placeholder="Nome fictício">
+
+                    <label for="numero-cartao">Número do cartão</label>
+                    <input type="text" id="numero-cartao" placeholder="0000 0000 0000 0000" maxlength="19" inputmode="numeric">
+
+                    <div class="campos-duplos">
+                        <div>
+                            <label for="validade">Validade</label>
+                            <input type="text" id="validade" placeholder="MM/AA" maxlength="5">
+                        </div>
+
+                        <div>
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" placeholder="000" maxlength="3" inputmode="numeric">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RESUMO DO PEDIDO -->
+        <aside class="resumo-pedido">
+            <h2>Resumo do pedido</h2>
+
+            <div class="linha-resumo">
+                <span>Subtotal</span>
+                <strong id="subtotal">R$ 0,00</strong>
+            </div>
+
+            <div class="linha-resumo">
+                <span>Frete</span>
+                <strong id="valor-frete">A calcular</strong>
+            </div>
+
+            <div class="divisor"></div>
+
+            <div class="linha-total">
+                <span>Total</span>
+                <strong id="total">R$ 0,00</strong>
+            </div>
+
+            <button type="button" id="finalizar-pedido" class="botao-finalizar">
+                FINALIZAR PEDIDO
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <p class="seguranca">
+                <i class="fa-solid fa-lock"></i>
+                Ambiente demonstrativo de compra
+            </p>
+
+            <a href="../carrinho/carrinho.html" class="voltar-carrinho">
+                <i class="fa-solid fa-arrow-left"></i>
+                Voltar ao carrinho
+            </a>
+        </aside>
+
+    </div>
+
+</main>
+
+<footer class="rodape">
+    <a href="../home-page/home-page.html" class="logo">guará<span>.</span></a>
+    <p>Moda esportiva com responsabilidade.</p>
+    <span>© 2026 Guará. Todos os direitos reservados.</span>
+</footer>
+
+<script src="pagamento.js"></script>
+</body>
+</html>
