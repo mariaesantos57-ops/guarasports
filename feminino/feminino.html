@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guará | Feminino</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="feminino.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="cabecalho">
+
+        <div class="cabecalho-principal">
+
+            <a href="../home-page/home-page.html" class="logo">guará<span>.</span></a>
+
+            <form class="barra-pesquisa" id="form-pesquisa">
+                <input type="search" id="pesquisa" placeholder="O que você está procurando?">
+                <button type="submit">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+
+            <div class="icones-cabecalho">
+
+                <a href="../login/login.html" aria-label="Minha conta">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+
+                <a href="../rastreamento/rastreamento.html" title="Rastrear meu pedido">
+    <i class="fa-solid fa-truck-fast"></i>
+</a>
+
+                <a href="../carrinho/carrinho.html" class="icone-carrinho" aria-label="Carrinho">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span id="contador-carrinho">0</span>
+                </a>
+
+            </div>
+
+            <button class="menu-mobile" id="menu-mobile" type="button">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+        <nav class="menu-navegacao" id="menu-navegacao">
+            <a href="../home-page/home-page.html">Início</a>
+            <a href="../masculino/masculino.html">Masculino</a>
+            <a href="./feminino.html">Feminino</a>
+            <a href="../home-page/home-page.html#categorias">Categorias</a>
+            <a href="../home-page/home-page.html#lancamentos">Lançamentos</a>
+            <a href="../home-page/home-page.html#ofertas">Ofertas</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- BANNER DA CATEGORIA -->
+
+        <section class="banner-feminino">
+
+            <div class="banner-texto">
+                <span>GUARÁ SPORTSWEAR</span>
+
+                <h1>
+                    MOVIMENTO<br>
+                    COM <strong>ESTILO.</strong>
+                </h1>
+
+                <p>
+                    Conforto, desempenho e estilo para acompanhar você em todos os desafios.
+                </p>
+
+                <a href="#produtos" class="botao-banner">
+                    ENCONTRE SEU ESTILO
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+            </div>
+
+          
+
+        </section>
+
+
+        <!-- PRODUTOS -->
+
+        <section class="secao-produtos" id="produtos">
+
+            <div class="caminho-pagina">
+                <a href="../home-page/home-page.html">Início</a>
+                <i class="fa-solid fa-chevron-right"></i>
+                <span>Feminino</span>
+            </div>
+
+            <div class="cabecalho-produtos">
+
+                <div>
+                    <span>SELEÇÃO GUARÁ</span>
+                    <h2>FEMININO</h2>
+                    <p>Peças pensadas para acompanhar seu ritmo.</p>
+                </div>
+
+                <div class="ordenar">
+                    <label for="ordenacao">Ordenar por:</label>
+
+                    <select id="ordenacao">
+                        <option value="padrao">Mais relevantes</option>
+                        <option value="menor">Menor preço</option>
+                        <option value="maior">Maior preço</option>
+                    </select>
+                </div>
+
+            </div>
+
+
+            <div class="grade-produtos">
+
+                <!-- PRODUTO 1 -->
+
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+                        <span class="etiqueta-produto">DESTAQUE</span>
+                        <button class="favoritar" type="button">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <img src="../imagens-2/Camiseta Dry Fit.jpg" alt="Camiseta Dry Fit" onerror="this.style.display='none'">
+                    </div>
+
+                    <div class="produto-info">
+                        <p class="categoria-produto">FEMININO</p>
+                        <h3>Camiseta Dry Fit"</h3>
+                        <strong>R$ 139,90</strong>
+                        <p class="parcelamento">Em até 3x de R$ 46,63</p>
+
+                        <button class="botao-carrinho" type="button">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            Adicionar ao carrinho
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PRODUTO 2 -->
+
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+                        <button class="favoritar" type="button">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <img src="../imagens-2/Camiseta Dry Fit Volei.jpg" alt="Camiseta Dry Fit Vôlei" onerror="this.style.display='none'">
+                    </div>
+
+                    <div class="produto-info">
+                        <p class="categoria-produto">FEMININO</p>
+                        <h3>Camiseta Dry Fit Vôlei</h3>
+                        <strong>R$ 169,90</strong>
+                        <p class="parcelamento">Em até 3x de R$ 56,63</p>
+
+                        <button class="botao-carrinho" type="button">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            Adicionar ao carrinho
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PRODUTO 3 -->
+
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+                        <span class="etiqueta-produto">LANÇAMENTO</span>
+                        <button class="favoritar" type="button">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <!-- ADICIONE A IMAGEM EM: ../imagens-2/fem-top-cropped.png -->
+                        <img src="../imagens-2/Medalha de Competição Unisex.jpg" alt="Medalha Competição Unisex" onerror="this.style.display='none'">
+                    </div>
+
+                    <div class="produto-info">
+                        <p class="categoria-produto">FEMININO</p>
+                        <h3>Medalha Competição Unisex</h3>
+                        <strong>R$ 99,90</strong>
+                        <p class="parcelamento">Em até 3x de R$ 33,30</p>
+
+                        <button class="botao-carrinho" type="button">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            Adicionar ao carrinho
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- PRODUTO 4 -->
+
+                <article class="produto-card">
+
+                    <div class="produto-imagem">
+                        <button class="favoritar" type="button">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+
+                        <!-- ADICIONE A IMAGEM EM: ../imagens-2/fem-camiseta-dry-fit.png -->
+                        <img src="../imagens-2/GARRAFA UNISEX.jpg" alt="Garrafa Unisex" onerror="this.style.display='none'">
+                    </div>
+
+                    <div class="produto-info">
+                        <p class="categoria-produto">FEMININO</p>
+                        <h3>Garrafa Unisex</h3>
+                        <strong>R$ 109,90</strong>
+                        <p class="parcelamento">Em até 3x de R$ 36,63</p>
+
+                        <button class="botao-carrinho" type="button">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                            Adicionar ao carrinho
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- OS PRÓXIMOS PRODUTOS ENTRAM AQUI -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="rodape">
+
+        <div class="rodape-principal">
+
+            <div class="rodape-marca">
+                <a href="../home-page/home-page.html" class="logo logo-rodape">
+                    guará<span>.</span>
+                </a>
+
+                <p>
+                    Moda esportiva com responsabilidade.
+                    Vista sua melhor versão em cada movimento.
+                </p>
+            </div>
+
+            <div class="rodape-links">
+                <h3>INSTITUCIONAL</h3>
+                <a href="../home-page/home-page.html">Início</a>
+                <a href="../home-page/home-page.html#categorias">Categorias</a>
+                <a href="../home-page/home-page.html#lancamentos">Lançamentos</a>
+            </div>
+
+            <div class="rodape-links">
+                <h3>ATENDIMENTO</h3>
+                <a href="#">Central de ajuda</a>
+                <a href="#">Trocas e devoluções</a>
+                <a href="#">Política de privacidade</a>
+            </div>
+
+            <div class="rodape-social">
+                <h3>ACOMPANHE A GUARÁ</h3>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                    @guara.oficial
+                </a>
+
+                <p>+20 mil clientes satisfeitos</p>
+            </div>
+
+        </div>
+
+        <div class="rodape-final">
+            <p>© 2026 Guará. Todos os direitos reservados.</p>
+            <span>Moda esportiva com responsabilidade.</span>
+        </div>
+
+    </footer>
+
+    <script src="feminino.js"></script>
+
+</body>
+</html>
