@@ -1,0 +1,273 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro | Guará</title>
+
+    <link rel="stylesheet" href="./cadastro.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Fontes -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+        <div class="logo">
+            <a href="../index.html">guará</a>
+        </div>
+
+        <div class="icones">
+
+            <a href="../login/login.html" title="Minha conta">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+            <a href="../rastreamento/rastreamento.html" title="Rastrear meu pedido">
+    <i class="fa-solid fa-truck-fast"></i>
+</a>
+
+            <a href="#" title="Carrinho">
+                <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- MENU -->
+    <nav class="menu">
+
+        <div class="menu-esquerdo">
+
+            <a href="#">Enviar para</a>
+
+            <a href="#">Todas as categorias</a>
+
+            <a href="#">Sobre nós</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="cadastro-container">
+
+        <section class="cadastro-card">
+
+            <!-- ÍCONE PRINCIPAL -->
+            <div class="cadastro-icone">
+                <i class="fa-regular fa-user"></i>
+            </div>
+
+
+            <!-- TÍTULO -->
+            <div class="cadastro-header">
+
+                <h1>Crie sua conta</h1>
+
+                <p>
+                    Faça parte da Guará e aproveite
+                    todas as nossas novidades.
+                </p>
+
+            </div>
+
+
+            <!-- FORMULÁRIO -->
+            <form class="cadastro-form">
+
+                <!-- E-MAIL -->
+                <div class="campo">
+
+                    <label for="email">E-mail</label>
+
+                    <div class="input-container">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Digite seu e-mail"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- NOME -->
+                <div class="campo">
+
+                    <label for="nome">Nome completo</label>
+
+                    <div class="input-container">
+
+                        <i class="fa-regular fa-user"></i>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            placeholder="Digite seu nome completo"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- SENHA -->
+                <div class="campo">
+
+                    <label for="senha">Senha</label>
+
+                    <div class="input-container">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="senha"
+                            placeholder="Crie uma senha"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- CPF -->
+                <div class="campo">
+
+                    <label for="cpf">CPF</label>
+
+                    <div class="input-container">
+
+                        <i class="fa-regular fa-id-card"></i>
+
+                        <input
+                            type="text"
+                            id="cpf"
+                            placeholder="Digite seu CPF"
+                            maxlength="14"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- CEP -->
+                <div class="campo">
+
+                    <label for="cep">CEP</label>
+
+                    <div class="input-container">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <input
+                            type="text"
+                            id="cep"
+                            placeholder="Digite seu CEP"
+                            maxlength="9"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTÃO CADASTRAR -->
+         <button type="submit" class="botao botao-criar">
+    Criar minha conta
+</button>
+
+
+                <!-- SEPARADOR -->
+                <div class="separador-google">
+                    <span>ou</span>
+                </div>
+
+
+                <!-- GOOGLE -->
+                <button type="button" class="botao botao-google">
+
+                    <i class="fa-brands fa-google"></i>
+
+                    Cadastrar com Google
+
+                </button>
+
+
+                <!-- LOGIN -->
+                <a href="../login/login.html" class="botao botao-secundario">
+
+                    Já tenho uma conta
+
+                </a>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="rodape-item">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <p>@guara.oficial</p>
+
+        </div>
+
+        <div class="rodape-item">
+
+            <i class="fa-solid fa-users"></i>
+
+            <p>+20mil clientes satisfeitos</p>
+
+        </div>
+
+        <div class="rodape-item">
+
+            <i class="fa-solid fa-leaf"></i>
+
+            <p>
+                moda esportiva<br>
+                com responsabilidade
+            </p>
+
+        </div>
+
+        <div class="rodape-logo">
+            guará
+        </div>
+
+    </footer>
+ <script src="cadastro.js"></script>
+</body>
+</html>
+```
